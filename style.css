@@ -1,0 +1,149 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;600&family=Noto+Serif+KR:wght@400;600&display=swap");
+
+body{
+  margin:0;
+  font-family: "Noto Sans KR", system-ui, -apple-system, "Apple SD Gothic Neo", sans-serif;
+  background:#fff;
+  color:#111;
+}
+
+#black-subtitle{
+  font-family: "Noto Serif KR", serif;
+}
+
+#black-subtitle{
+  font-size:28px;
+  font-weight:500;
+  letter-spacing:-0.02em;
+  line-height:1.35;
+}
+
+main{
+  max-width:680px;
+  margin:60px auto;
+  padding:0 20px;
+}
+
+.post{
+  margin-bottom:80px;
+  cursor:pointer;
+}
+
+.post h2{
+  margin:0 0 10px;
+  font-size:18px;
+  font-weight:600;
+}
+
+.post p{
+  margin:10px 0 0;
+  line-height:1.75;
+  opacity:0;
+  max-height:0;
+  overflow:hidden;
+  transition: max-height 280ms ease, opacity 280ms ease;
+}
+
+.post.open p{
+  opacity:.9;
+  max-height:800px; /* 글이 더 길면 숫자 키우면 됨 */
+}
+
+.post p::before{
+  content: "> ";
+  opacity:.7;
+}
+
+#keys{
+  position:fixed;
+  right:16px;
+  top:40%;
+}
+#keys{
+  position:fixed;
+  right:16px;
+  top:40%;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+#keys button{
+  padding:10px 12px;
+  border-radius:12px;
+  border:1px solid rgba(0,0,0,.15);
+  background:rgba(255,255,255,.9);
+  cursor:pointer;
+  font-size:14px;
+}
+
+#keys button.locked{
+  opacity:.4;
+  cursor:default;
+}
+
+#keys button.active{
+  font-weight:700;
+  border-color: rgba(0,0,0,.4);
+}
+#progress{
+  margin-top:12px;
+  font-size:13px;
+  opacity:0.6;
+}
+.post{
+  margin-bottom:18px;
+  cursor:pointer;
+  padding:12px 10px;
+  border-radius:12px;
+}
+
+.post:hover{
+  background: rgba(0,0,0,.03);
+}
+
+.post p{
+  margin:10px 0 0;
+  line-height:1.75;
+  opacity:.9;
+  display:none; /* 기본은 접힘 */
+}
+
+.post.open p{
+  display:block; /* 열리면 보임 */
+}
+
+.post p::before{
+  content: "> ";
+  opacity:.7;
+}
+#footer{
+  max-width:680px;
+  margin:80px auto 120px;
+  padding:0 20px;
+  text-align:center;
+}
+
+#resetBtn{
+  padding:10px 14px;
+  border-radius:12px;
+  border:1px solid rgba(0,0,0,.18);
+  background:#fff;
+  cursor:pointer;
+  opacity:.8;
+}
+#resetBtn:hover{ opacity:1; }
+#black-subtitle-card{
+  padding:80px 24px;
+  text-align:center;
+  background:#000;
+  color:#fff;
+  transition: background 1s ease, color 1s ease;
+}
+.post h2{
+  opacity:.95;
+}
+.post.open h2{
+  opacity:1;
+}
+
